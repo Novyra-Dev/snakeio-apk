@@ -69,10 +69,10 @@ jobs:
             --splashBackgroundColor "$BG" --splashBackgroundColorDark "$BG"
 
       - name: Sync web files
-          run: |
-            npx cap sync android
-            sed -i 's#@mipmap/ic_launcher_background#@color/ic_launcher_background#g' android/app/src/main/res/mipmap-anydpi-v26/*.xml
-            printf '<resources><color name="ic_launcher_background">#070d0f</color></resources>\n' > android/app/src/main/res/values/ic_launcher_colors.xml
+        run: |
+          npx cap sync android
+          sed -i 's#@mipmap/ic_launcher_background#@color/ic_launcher_background#g' android/app/src/main/res/mipmap-anydpi-v26/*.xml
+          printf '<resources><color name="ic_launcher_background">#070d0f</color></resources>\n' > android/app/src/main/res/values/ic_launcher_colors.xml
 
       - name: Customize app (version, orientation, theme, permissions)
         run: |
