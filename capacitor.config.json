@@ -1,0 +1,7 @@
+{
+  "appId": "com.novyra.snakeio",
+  "appName": "Snake.io",
+  "webDir": "www",
+  "backgroundColor": "#070d0f",
+  "android": { "allowMixedContent": true }
+}
